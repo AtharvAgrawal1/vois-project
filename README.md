@@ -1,1 +1,7 @@
-# vois-project
+AI-Based Network Intrusion Detection
+System
+1. Introduction
+This document serves as the primary implementation guide for the AI-Powered Network
+Intrusion Detection System (NIDS). It outlines the necessary environment prerequisites,
+installation procedures, and execution steps required to deploy the Machine Learning model
+and the real-time monitoring dashboard.
